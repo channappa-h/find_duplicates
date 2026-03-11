@@ -1,0 +1,6 @@
+scikit-learn
+pytesseract
+pdf2image
+Pillow
+pypdf
+python-docx
